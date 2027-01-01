@@ -1,0 +1,11 @@
+Robotic or laparoscopic surgery for rectal cancer: what happens to erectile and urinary function?
+
+Total mesorectal excision passes within millimetres of the autonomic nerves that control erection and the bladder. The robotic platform offers a better view and better reach at the pelvic floor, and earlier meta-analyses concluded that it preserves function better. We repeated the question in men only, rating randomised trials and cohorts separately and reading every estimate against a threshold of clinical importance.
+
+Twenty studies (five randomised, 5,863 patients) were included, 13 of them in pooled analyses. The IIEF-5 was higher after robotic surgery at 3 months (mean difference 1.91 points, 95% CI 0.68 to 3.14), 6 months (1.58, 0.34 to 2.82) and 12 months (1.00, 0.41 to 1.60). In the two randomised trials that reported it, the difference was about 3 points at 3 and 6 months. The IPSS was about 1 point lower throughout, and every interval lay within the 3-point threshold.
+
+Whether 3 points matter to the patient depends on the threshold. They exceed the 2-point convention we adopted for the IIEF-5 and fall short of the 4 points described for the erectile domain of the full IIEF, and no between-group threshold has been validated. At one year the difference is below both.
+
+GRADE certainty was moderate for erectile function at 3 and 12 months and low for urinary symptoms. All the studies relied on unblinded self-report. A trial in sexually active men, with blinded outcome collection and follow-up beyond two years, is what this question still needs.
+
+Work by the University of São Paulo Medical School with UNINOVE, led by Pedro Averbach, with Eduarda Sabá Cordeiro de Oliveira Menezes, Bianca Caroline Benedicto and José Pinhata Otoch. Open access in Colorectal Disease. The link is in the first comment.
