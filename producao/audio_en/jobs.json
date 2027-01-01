@@ -1,0 +1,114 @@
+[
+ {
+  "dir": "B01_en",
+  "file": "raw_s1.mp3",
+  "text": "Your study came back with p equal to zero point zero four. So the treatment works... right? Not so fast.",
+  "prev": "",
+  "next": "The p value starts from a world where the treatment does nothing. It tells you how surprising your data would be in that world... not the chance that the treatment works."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s2.mp3",
+  "text": "The p value starts from a world where the treatment does nothing. It tells you how surprising your data would be in that world... not the chance that the treatment works.",
+  "prev": "Your study came back with p equal to zero point zero four. So the treatment works... right? Not so fast.",
+  "next": "Repeat the same study twenty times, and p jumps around, from zero point zero zero one to zero point three. Geoff Cumming called it the dance of the p values."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s3.mp3",
+  "text": "Repeat the same study twenty times, and p jumps around, from zero point zero zero one to zero point three. Geoff Cumming called it the dance of the p values.",
+  "prev": "The p value starts from a world where the treatment does nothing. It tells you how surprising your data would be in that world... not the chance that the treatment works.",
+  "next": "With fifty thousand patients, a tiny effect gives p below zero point zero zero one. With thirty patients, a large effect can miss the cut-off."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s4.mp3",
+  "text": "With fifty thousand patients, a tiny effect gives p below zero point zero zero one. With thirty patients, a large effect can miss the cut-off.",
+  "prev": "Repeat the same study twenty times, and p jumps around, from zero point zero zero one to zero point three. Geoff Cumming called it the dance of the p values.",
+  "next": "So the first question is: how big is the effect? In days, in millilitres, in patients spared."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s5.mp3",
+  "text": "So the first question is: how big is the effect? In days, in millilitres, in patients spared.",
+  "prev": "With fifty thousand patients, a tiny effect gives p below zero point zero zero one. With thirty patients, a large effect can miss the cut-off.",
+  "next": "Then read the confidence interval. It shows every effect that fits your data, from the smallest to the largest."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s6.mp3",
+  "text": "Then read the confidence interval. It shows every effect that fits your data, from the smallest to the largest.",
+  "prev": "So the first question is: how big is the effect? In days, in millilitres, in patients spared.",
+  "next": "And zero point zero five is a convention, not a law of nature. Zero point zero four nine and zero point zero five one say almost the same thing."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s7.mp3",
+  "text": "And zero point zero five is a convention, not a law of nature. Zero point zero four nine and zero point zero five one say almost the same thing.",
+  "prev": "Then read the confidence interval. It shows every effect that fits your data, from the smallest to the largest.",
+  "next": "So instead of asking, was it significant... ask: how much, and how sure? Tell me in the comments which city you are watching from."
+ },
+ {
+  "dir": "B01_en",
+  "file": "raw_s8.mp3",
+  "text": "So instead of asking, was it significant... ask: how much, and how sure? Tell me in the comments which city you are watching from.",
+  "prev": "And zero point zero five is a convention, not a law of nature. Zero point zero four nine and zero point zero five one say almost the same thing.",
+  "next": ""
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s1.mp3",
+  "text": "Ninety-five percent confidence interval. Everybody reports it... but what does the ninety-five percent mean?",
+  "prev": "",
+  "next": "Imagine repeating the same study a hundred times, each one with its own interval. About ninety-five of them will contain the true value."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s2.mp3",
+  "text": "Imagine repeating the same study a hundred times, each one with its own interval. About ninety-five of them will contain the true value.",
+  "prev": "Ninety-five percent confidence interval. Everybody reports it... but what does the ninety-five percent mean?",
+  "next": "The ninety-five percent belongs to the method, not to your interval. Yours either caught the true value, or it did not."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s3.mp3",
+  "text": "The ninety-five percent belongs to the method, not to your interval. Yours either caught the true value, or it did not.",
+  "prev": "Imagine repeating the same study a hundred times, each one with its own interval. About ninety-five of them will contain the true value.",
+  "next": "More patients, narrower interval. Thirty, a hundred and twenty, four hundred and eighty: each time the sample grows four times, the interval is cut in half."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s4.mp3",
+  "text": "More patients, narrower interval. Thirty, a hundred and twenty, four hundred and eighty: each time the sample grows four times, the interval is cut in half.",
+  "prev": "The ninety-five percent belongs to the method, not to your interval. Yours either caught the true value, or it did not.",
+  "next": "Want ninety-nine percent confidence? Then you need a bigger net. The interval gets wider."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s5.mp3",
+  "text": "Want ninety-nine percent confidence? Then you need a bigger net. The interval gets wider.",
+  "prev": "More patients, narrower interval. Thirty, a hundred and twenty, four hundred and eighty: each time the sample grows four times, the interval is cut in half.",
+  "next": "For a ratio, look at the number one. If the interval crosses one, the data are compatible with no effect at all."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s6.mp3",
+  "text": "For a ratio, look at the number one. If the interval crosses one, the data are compatible with no effect at all.",
+  "prev": "Want ninety-nine percent confidence? Then you need a bigger net. The interval gets wider.",
+  "next": "A wide interval is not a flaw of the study. It is the data telling you that information is missing."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s7.mp3",
+  "text": "A wide interval is not a flaw of the study. It is the data telling you that information is missing.",
+  "prev": "For a ratio, look at the number one. If the interval crosses one, the data are compatible with no effect at all.",
+  "next": "So read both ends. Ask whether the smallest and the largest plausible effects would change what you do. And tell me in the comments which city you are watching from."
+ },
+ {
+  "dir": "B02_en",
+  "file": "raw_s8.mp3",
+  "text": "So read both ends. Ask whether the smallest and the largest plausible effects would change what you do. And tell me in the comments which city you are watching from.",
+  "prev": "A wide interval is not a flaw of the study. It is the data telling you that information is missing.",
+  "next": ""
+ }
+]

@@ -68,5 +68,15 @@
   "date": "2026-12-24",
   "id": "B10_en",
   "text": "Borenstein and colleagues (2017) showed why I² does not measure how much the effect varies. That is why the prediction interval should sit next to the summary estimate. #metaanalysis #biostatistics"
+ },
+ {
+  "date": "2027-01-04",
+  "id": "B01_en",
+  "text": "Repeat the same study twenty times and p swings from 0.001 to 0.3 (Cumming, 2014). One minute on what p = 0.04 says, and what it does not. #biostatistics #clinicalresearch"
+ },
+ {
+  "date": "2027-01-07",
+  "id": "B02_en",
+  "text": "The definition of a 95% CI I use in class, with the fishing-net picture. A wide interval is not a flaw of the study, it is the data saying that information is missing. #biostatistics #clinicalresearch"
  }
 ]
